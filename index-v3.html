@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Método E3: Eficiência, Evolução e Escala | Consultoria Empresarial</title>
+  <meta name="description" content="Consultoria em eficiência e inteligência empresarial. Identificamos gargalos, melhoramos processos e convertemos gestão em resultados mensuráveis." />
+  <meta name="keywords" content="Método E3, consultoria empresarial, eficiência operacional, processos, indicadores, gestão comercial, diagnóstico empresarial" />
+  <meta name="author" content="Método E3: Eficiência, Evolução e Escala" />
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Método E3: Eficiência, Evolução e Escala" />
+  <meta property="og:description" content="Orçamento enviado sem retorno e retrabalho corroem seu caixa todo mês. Descubra onde o dinheiro vaza." />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- FAVICON OFICIAL E3 TRAVADO (SVG 36x36: quadro branco rx='8', borda #D2D2D7, 3 pilares ascendentes) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg width='36' height='36' viewBox='0 0 36 36' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='1' y='1' width='34' height='34' rx='8' fill='%23FFFFFF' stroke='%23D2D2D7' stroke-width='1.5'/%3E%3Crect x='8.5' y='18' width='4.5' height='10' rx='2' fill='%231D1D1F'/%3E%3Crect x='15.75' y='13' width='4.5' height='15' rx='2' fill='%231D1D1F'/%3E%3Crect x='23' y='8' width='4.5' height='20' rx='2' fill='%230066CC'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            e3: {
+              alabaster: '#FAF9F6',
+              stone: '#F4F3EF',
+              white: '#FFFFFF',
+              ink: '#1D1D1F',
+              slate: '#515154',
+              muted: '#6E6E73',
+              border: '#E5E4DF',
+              blue: '#0066CC',
+              blueHover: '#0052A3',
+              green: '#16A34A',
+              greenHover: '#15803D',
+              emerald: '#15803D',
+              amber: '#D97706',
+              orange: '#EA580C',
+              red: '#DC2626',
+            }
+          },
+          boxShadow: {
+            'apple-sm': '0 4px 18px -2px rgba(29, 29, 31, 0.05), 0 1px 4px -1px rgba(29, 29, 31, 0.04)',
+            'apple-md': '0 14px 36px -6px rgba(29, 29, 31, 0.08), 0 4px 14px -3px rgba(29, 29, 31, 0.04)',
+            'apple-lg': '0 24px 56px -12px rgba(29, 29, 31, 0.12), 0 8px 24px -6px rgba(29, 29, 31, 0.06)',
+            'offer-amber': '0 20px 44px -12px rgba(217, 119, 6, 0.16), 0 6px 18px -4px rgba(29, 29, 31, 0.06)',
+            'offer-blue': '0 24px 52px -12px rgba(0, 102, 204, 0.22), 0 8px 20px -4px rgba(29, 29, 31, 0.07)',
+            'offer-emerald': '0 20px 44px -12px rgba(21, 128, 61, 0.16), 0 6px 18px -4px rgba(29, 29, 31, 0.06)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #515154;
+      background-color: #FAF9F6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      color: #1D1D1F;
+      letter-spacing: -0.022em;
+    }
+
+    .dark-surface h1,
+    .dark-surface h2,
+    .dark-surface h3,
+    .dark-surface h4 {
+      color: #FFFFFF;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .warm-hairline {
+      border-color: #E5E4DF;
+    }
+
+    .warm-hairline-strong {
+      border-color: #D6D5CE;
+    }
+
+    button, input, select, textarea, a {
+      touch-action: manipulation;
+    }
+
+    .editorial-underline {
+      position: relative;
+      display: inline-block;
+    }
+    .editorial-underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 1px;
+      height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #0066CC 0%, rgba(0, 102, 204, 0.25) 100%);
+    }
+
+    /* Malha arquitetônica visível em todas as telas (mobile, tablet e desktop) */
+    .architectural-grid-visible {
+      background-image:
+        linear-gradient(to right, rgba(29, 29, 31, 0.075) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(29, 29, 31, 0.075) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .alabaster-grid {
+      background-image:
+        linear-gradient(to right, rgba(29, 29, 31, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(29, 29, 31, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* Cartões translúcidos com backdrop-filter sobre malha e marca d'água */
+    .glass-warm {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Controle global dos selos de revisão */
+    body.hide-review-badges .review-badge {
+      display: none !important;
+    }
+
+    .review-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background-color: #FFFBEB;
+      border: 1px solid #FDE68A;
+      color: #92400E;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 9999px;
+      line-height: 1.3;
+    }
+
+    .review-badge-dark {
+      background-color: rgba(254, 243, 199, 0.14);
+      border-color: rgba(253, 230, 138, 0.45);
+      color: #FDE68A;
+    }
+  </style>
+</head>
+<body class="bg-e3-alabaster text-e3-slate selection:bg-blue-100 selection:text-e3-ink overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- HEADER FIXO TRANSLÚCIDO COM LOGOMARCA OFICIAL E3 TRAVADA              -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-[#FAF9F6]/90 backdrop-blur-xl border-b warm-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- LOGOMARCA OFICIAL E3 TRAVADA (SVG 36x36) -->
+        <a href="#" class="group inline-flex items-center gap-3 focus:outline-none" aria-label="Método E3: Início">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0 transition-transform duration-200 group-hover:scale-[1.03]" aria-hidden="true">
+            <rect x="1" y="1" width="34" height="34" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+            <rect x="8.5" y="18" width="4.5" height="10" rx="2" fill="#1D1D1F"/>
+            <rect x="15.75" y="13" width="4.5" height="15" rx="2" fill="#1D1D1F"/>
+            <rect x="23" y="8" width="4.5" height="20" rx="2" fill="#0066CC"/>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-xl tracking-tight text-e3-ink leading-none">
+              E3<span class="text-e3-blue">.</span> <span class="text-sm font-bold text-e3-ink hidden sm:inline">• Método E3</span>
+            </span>
+            <span class="text-[9.5px] font-bold tracking-[0.14em] text-e3-muted uppercase mt-1 leading-none">
+              Eficiência, Evolução e Escala
+            </span>
+          </div>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Navegação principal">
+          <a href="#diagnostico-hero" class="text-xs font-semibold text-e3-ink hover:text-e3-blue transition-colors">Diagnóstico</a>
+          <span class="text-e3-border">•</span>
+          <a href="#gargalos-carrossel" class="text-xs font-semibold text-e3-ink hover:text-e3-blue transition-colors">Dores vs Ganhos</a>
+          <span class="text-e3-border">•</span>
+          <a href="#metodologia" class="text-xs font-semibold text-e3-ink hover:text-e3-blue transition-colors">Método</a>
+          <span class="text-e3-border">•</span>
+          <a href="#solucoes" class="text-xs font-semibold text-e3-ink hover:text-e3-blue transition-colors">Soluções</a>
+          <span class="text-e3-border">•</span>
+          <a href="#quem-conduz" class="text-xs font-semibold text-e3-ink hover:text-e3-blue transition-colors">Quem conduz</a>
+        </nav>
+
+        <!-- Botão Pílula Azul + Menu Mobile -->
+        <div class="flex items-center gap-2.5">
+          <a
+            href="#diagnostico-card"
+            class="inline-flex items-center gap-2 bg-e3-blue hover:bg-e3-blueHover text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-apple-sm transition-all"
+          >
+            <span>Fazer diagnóstico de 2 min</span>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center p-2 rounded-full text-e3-ink hover:bg-e3-stone focus:outline-none"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Abrir menu"
+          >
+            <svg id="icon-menu-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 8h16M4 16h16" />
+            </svg>
+            <svg id="icon-menu-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-e3-alabaster border-t warm-hairline px-4 pt-3 pb-5 space-y-1">
+      <a href="#diagnostico-hero" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-e3-ink hover:bg-e3-stone">Diagnóstico</a>
+      <a href="#gargalos-carrossel" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-e3-ink hover:bg-e3-stone">Dores vs Ganhos</a>
+      <a href="#metodologia" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-e3-ink hover:bg-e3-stone">Método</a>
+      <a href="#solucoes" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-e3-ink hover:bg-e3-stone">Soluções</a>
+      <a href="#quem-conduz" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-e3-ink hover:bg-e3-stone">Quem conduz</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 1: A LEAD / HERO + DIAGNÓSTICO GRATUITO DE 6 DIMENSÕES          -->
+    <!-- ===================================================================== -->
+    <section id="diagnostico-hero" class="relative overflow-hidden bg-e3-alabaster alabaster-grid pt-10 pb-16 sm:pt-14 sm:pb-24 border-b warm-hairline">
+      <!-- Marca d'água E3 sutil -->
+      <svg class="pointer-events-none select-none absolute -right-12 -top-10 w-[440px] h-[440px] opacity-[0.045]" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect x="8.5" y="18" width="4.5" height="10" rx="2" fill="#1D1D1F"/>
+        <rect x="15.75" y="13" width="4.5" height="15" rx="2" fill="#1D1D1F"/>
+        <rect x="23" y="8" width="4.5" height="20" rx="2" fill="#0066CC"/>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+          <!-- Lado Esquerdo (5 Colunas): Headline + Subtítulo + Cartão Destaque -->
+          <div class="lg:col-span-5 lg:pt-2 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border warm-hairline shadow-apple-sm">
+              <span class="w-2 h-2 rounded-full bg-e3-blue"></span>
+              <span class="text-[11px] font-bold uppercase tracking-[0.12em] text-e3-blue">
+                CONSULTORIA EM EFICIÊNCIA E INTELIGÊNCIA EMPRESARIAL
+              </span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl xl:text-[42px] text-e3-ink tracking-tight leading-[1.12]">
+              Orçamento enviado sem retorno e retrabalho corroem seu caixa todo mês.
+              <span class="block text-[#0066CC] mt-2">Descubra onde o dinheiro vaza</span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-e3-slate leading-relaxed">
+              Nós ajudamos donos de pequenas e médias empresas a organizar o comercial, cortar desperdícios operacionais e acompanhar números reais em 30 dias, com rotina executável pela sua equipe.
+            </p>
+
+            <!-- Cartão em destaque com sombra suave e fundo branco -->
+            <div class="bg-white rounded-2xl border warm-hairline border-l-4 border-l-e3-blue p-5 shadow-apple-md">
+              <p class="font-display font-bold text-base sm:text-lg text-e3-ink leading-snug">
+                Identificamos gargalos, melhoramos processos e convertemos gestão em resultados mensuráveis.
+              </p>
+              <p class="mt-2.5 text-xs font-semibold text-e3-blue">
+                Leva 2 minutos • Sem cadastro obrigatório • Resultado na hora
+              </p>
+            </div>
+          </div>
+
+          <!-- Lado Direito (7 Colunas): Diagnóstico Preliminar Gratuito (6 Dimensões) -->
+          <div id="diagnostico-card" class="lg:col-span-7 scroll-mt-24">
+            <div class="bg-white rounded-3xl border warm-hairline shadow-apple-lg p-5 sm:p-7">
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b warm-hairline">
+                <div>
+                  <h2 class="font-display font-extrabold text-xl sm:text-2xl text-e3-ink">
+                    Diagnóstico preliminar gratuito (2 min)
+                  </h2>
+                  <p class="mt-1 text-xs sm:text-sm text-e3-slate">
+                    Dê uma nota de 1 (crítico) a 5 (controlado) para cada frente hoje:
+                  </p>
+                </div>
+
+                <div class="text-right bg-e3-alabaster px-3.5 py-2 rounded-2xl border warm-hairline tabular-nums">
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-e3-muted">Índice atual</span>
+                  <div class="flex items-baseline justify-end gap-1">
+                    <span id="hero-mini-score" class="font-display font-extrabold text-xl text-e3-blue">33%</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Lista Interativa das 6 Dimensões (escala 1 a 5) -->
+              <div id="dimensions-list" class="mt-4 space-y-2.5"></div>
+
+              <!-- Ações do Card -->
+              <div class="mt-5 pt-4 border-t warm-hairline flex flex-col sm:flex-row items-center justify-between gap-3">
+                <button
+                  id="btn-reset-diagnostico"
+                  type="button"
+                  class="text-xs font-semibold text-e3-muted hover:text-e3-ink underline underline-offset-4"
+                >
+                  Redefinir notas
+                </button>
+
+                <a
+                  href="#resultado-diagnostico"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-e3-blue hover:bg-e3-blueHover text-white font-bold text-xs sm:text-sm px-6 py-3.5 rounded-full shadow-apple-sm transition-all"
+                >
+                  <span>Ver meu diagnóstico e plano recomendado</span>
+                  <span aria-hidden="true">&darr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 2: RESULTADO DINÂMICO DO DIAGNÓSTICO                            -->
+    <!-- ===================================================================== -->
+    <section id="resultado-diagnostico" class="py-16 sm:py-24 bg-white border-b warm-hairline scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 pb-8 border-b warm-hairline">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.14em] text-e3-blue">
+              Leitura executiva em tempo real
+            </span>
+            <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl text-e3-ink tracking-tight">
+              Resultado do seu diagnóstico e <span class="text-e3-blue editorial-underline">plano recomendado</span>
+            </h2>
+          </div>
+          <p class="text-xs sm:text-sm text-e3-slate max-w-md">
+            O painel recalcula a maturidade da sua operação em tempo real e aponta os 2 gargalos que exigem atenção imediata.
+          </p>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Coluna Esquerda (5 Colunas): Pontuação X de 30, Percentual, Barra e 2 Gargalos -->
+          <div class="lg:col-span-5 bg-e3-alabaster rounded-3xl border warm-hairline p-6 sm:p-8 shadow-apple-md flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-4 pb-5 border-b warm-hairline">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-e3-muted">Índice de maturidade</span>
+                  <div class="mt-1 flex items-baseline gap-2 tabular-nums">
+                    <span id="live-pct" class="font-display font-extrabold text-4xl sm:text-5xl text-e3-ink tracking-tight">33%</span>
+                  </div>
+                </div>
+                <span id="live-band-badge" class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold bg-red-50 border border-red-200 text-e3-red">
+                  Faixa Crítica
+                </span>
+              </div>
+
+              <!-- Barra visual de maturidade (escala Vermelho -> Âmbar -> Azul -> Verde) -->
+              <div class="mt-5">
+                <div class="flex justify-between text-[11px] font-bold text-e3-muted mb-1.5 tabular-nums">
+                  <span>5% (Crítico)</span>
+                  <span>41% (Estruturação)</span>
+                  <span>72% a 100% (Estruturada)</span>
+                </div>
+                <div class="relative w-full h-3.5 rounded-full overflow-hidden border warm-hairline" style="background: linear-gradient(90deg, #DC2626 0%, #D97706 38%, #0066CC 72%, #15803D 100%);">
+                  <div id="maturity-marker" class="absolute top-0 bottom-0 w-1.5 bg-white shadow-[0_0_0_2px_#1D1D1F] rounded-full transition-all duration-300" style="left: 29%;"></div>
+                </div>
+              </div>
+
+              <!-- Desempenho por dimensão -->
+              <div class="mt-6">
+                <span class="block text-xs font-bold uppercase tracking-wider text-e3-ink mb-3">
+                  Nota por frente avaliada
+                </span>
+                <div id="live-bars-container" class="space-y-3"></div>
+              </div>
+
+              <!-- 2 Maiores Gargalos -->
+              <div class="mt-6 pt-5 border-t warm-hairline">
+                <span class="block text-xs font-bold uppercase tracking-wider text-e3-ink mb-2.5">
+                  Os 2 piores gargalos hoje
+                </span>
+                <div id="live-bottlenecks" class="space-y-2"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna Direita (7 Colunas): Bloco Dinâmico em 1ª Pessoa + CTA Baixa Fricção -->
+          <div id="copy-recommendation-card" class="lg:col-span-7 bg-white rounded-3xl border-2 border-amber-500 p-6 sm:p-9 shadow-offer-amber flex flex-col justify-between">
+            <div class="space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span id="rec-badge-pill" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-50 text-amber-800">
+                  E3 Raio-X Empresarial
+                </span>
+                <span id="rec-price-tag" class="font-display font-extrabold text-xl sm:text-2xl text-e3-ink tabular-nums">
+                  R$ 1.490 <span class="text-xs font-semibold text-e3-muted">• pagamento único</span>
+                </span>
+              </div>
+
+              <div>
+                <h3 id="live-rec-title" class="font-display font-extrabold text-2xl sm:text-3xl text-e3-ink leading-tight">
+                  Sua operação mostra vazamento claro de receita e tempo
+                </h3>
+              </div>
+
+              <div class="bg-e3-alabaster rounded-2xl border warm-hairline p-5">
+                <p id="rec-body-text" class="text-sm sm:text-base text-e3-ink leading-relaxed">
+                  Nos dados que você marcou, há sinal forte de orçamentos esfriando, retrabalho e decisões sem base numérica. Antes de comprar sistema novo ou contratar mais gente, nós recomendamos mapear onde o dinheiro sai primeiro com o E3 Raio-X Empresarial.
+                </p>
+              </div>
+
+              <!-- Resumo da Oferta Recomendada -->
+              <div>
+                <span class="block text-xs font-bold uppercase tracking-wider text-e3-ink mb-2.5">
+                  O que entra nesta etapa:
+                </span>
+                <ul id="rec-deliverables-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-e3-ink"></ul>
+              </div>
+            </div>
+
+            <!-- CTA de Baixa Fricção -->
+            <div class="mt-7 pt-6 border-t warm-hairline space-y-3">
+              <a
+                id="live-wa-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2.5 bg-e3-green hover:bg-e3-greenHover text-white font-bold text-sm sm:text-base px-6 py-4 rounded-full shadow-apple-md transition-all"
+              >
+                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.477 1.332 4.992L2 22l5.176-1.355a9.926 9.926 0 0 0 4.855 1.266h.004c5.512 0 9.965-4.453 9.965-9.969A9.93 9.93 0 0 0 19.08 4.91 9.914 9.914 0 0 0 12.031 2zm5.816 14.273c-.246.691-1.43 1.324-1.984 1.406-.508.074-1.148.105-1.855-.117-.43-.137-.98-.32-1.688-.625-2.969-1.281-4.906-4.273-5.055-4.473-.148-.199-1.207-1.605-1.207-3.063 0-1.457.762-2.172 1.031-2.469.27-.297.59-.371.785-.371.195 0 .391.004.563.012.18.008.422-.07.66.504.246.594.836 2.043.91 2.191.074.148.121.32.023.516-.098.199-.148.32-.293.492-.148.172-.312.383-.445.516-.148.148-.305.309-.133.605.172.297.766 1.262 1.645 2.043 1.133 1.008 2.086 1.32 2.383 1.469.297.148.469.125.641-.074.172-.199.738-.859.934-1.156.195-.297.391-.246.66-.148.27.098 1.719.813 2.012.961.297.148.492.223.566.344.074.125.074.715-.172 1.406z"/>
+                </svg>
+                <span>Agendar conversa de 15 min sobre meu resultado</span>
+              </a>
+              <p class="text-xs text-e3-muted text-center">
+                Escolha terça ou quinta, manhã ou tarde, direto no WhatsApp. Conversa sem obrigação de contratar projeto.
+              </p>
+              <p id="webhook-status-note" class="hidden text-xs text-e3-green font-semibold text-center"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 3: CARROSSEL DORES (VERMELHO) VS GANHOS (VERDE/AZUL)            -->
+    <!-- ===================================================================== -->
+    <section id="gargalos-carrossel" class="py-16 sm:py-24 bg-e3-stone border-b warm-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-[0.14em] text-e3-blue">
+              Mecanismo do problema
+            </span>
+            <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl text-e3-ink tracking-tight leading-tight">
+              Onde as PMEs mais perdem caixa na rotina sem perceber
+            </h2>
+            <p class="mt-3 text-sm sm:text-base text-e3-slate">
+              Deslize ou clique nas abas para comparar o custo do modelo atual com o que muda quando organizamos a operação.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <button
+              id="carousel-prev-btn"
+              type="button"
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-white border warm-hairline shadow-apple-sm text-e3-ink hover:border-e3-blue hover:text-e3-blue transition-colors"
+              aria-label="Slide anterior"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              id="carousel-next-btn"
+              type="button"
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-white border warm-hairline shadow-apple-sm text-e3-ink hover:border-e3-blue hover:text-e3-blue transition-colors"
+              aria-label="Próximo slide"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Abas dos 4 Slides -->
+        <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Dores e ganhos por área">
+          <button type="button" data-slide="0" class="carousel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-e3-ink text-white shadow-apple-sm transition-all">
+            1. Comercial e vendas
+          </button>
+          <button type="button" data-slide="1" class="carousel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-e3-ink border warm-hairline hover:border-e3-blue transition-all">
+            2. Operação e retrabalho
+          </button>
+          <button type="button" data-slide="2" class="carousel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-e3-ink border warm-hairline hover:border-e3-blue transition-all">
+            3. Custos e margem
+          </button>
+          <button type="button" data-slide="3" class="carousel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-e3-ink border warm-hairline hover:border-e3-blue transition-all">
+            4. Gestão e tecnologia
+          </button>
+        </div>
+
+        <!-- Área Deslizável (Swipe) -->
+        <div id="carousel-swipe-zone" class="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch select-none">
+          <!-- Lado Esquerdo: Dor (Vermelho) -->
+          <div class="bg-[#FEF2F2] rounded-3xl border-2 border-red-200 p-7 sm:p-9 shadow-apple-md flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-red-100 text-e3-red">
+                  <span class="w-2 h-2 rounded-full bg-e3-red"></span>
+                  Dor atual
+                </span>
+                <span id="carousel-counter" class="text-xs font-bold text-e3-red tabular-nums">1 / 4</span>
+              </div>
+              <h3 id="pain-slide-title" class="mt-5 font-display font-extrabold text-2xl text-e3-ink">
+                1. Comercial e vendas
+              </h3>
+              <p id="pain-slide-desc" class="mt-4 text-sm sm:text-base text-e3-ink leading-relaxed font-medium">
+                Orçamentos enviados somem sem cobrança. Clientes que já compraram ficam meses sem contato e o fechamento depende da sorte no fim do mês.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-red-200/80 text-xs font-bold text-e3-red">
+              Impacto direto no caixa todo mês
+            </div>
+          </div>
+
+          <!-- Lado Direito: Ganho com Método E3 (Verde/Azul) -->
+          <div class="bg-white rounded-3xl border-2 border-emerald-500 p-7 sm:p-9 shadow-offer-emerald flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-emerald-50 text-e3-emerald">
+                  <span class="w-2 h-2 rounded-full bg-e3-green"></span>
+                  Ganho com Método E3
+                </span>
+                <span class="text-xs font-bold text-e3-blue">Rotina executável</span>
+              </div>
+              <h3 id="benefit-slide-title" class="mt-5 font-display font-extrabold text-2xl text-e3-ink">
+                1. Comercial e vendas
+              </h3>
+              <p id="benefit-slide-desc" class="mt-4 text-sm sm:text-base text-e3-slate leading-relaxed font-medium">
+                Funil com etapas claras, rotina diária de retorno de propostas e plano prático para reativar clientes inativos.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t warm-hairline flex items-center justify-between">
+              <span class="text-xs font-bold text-e3-emerald">Acompanhado por indicadores</span>
+              <a href="#solucoes" class="text-xs font-bold text-e3-blue hover:underline">
+                Ver soluções &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 4: MECANISMO DA FUNÇÃO: METODOLOGIA (4 PILARES)                 -->
+    <!-- ===================================================================== -->
+    <section id="metodologia" class="py-16 sm:py-24 bg-e3-alabaster border-b warm-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-[0.14em] text-e3-blue">
+            Mecanismo da função
+          </span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl text-e3-ink tracking-tight leading-tight">
+            Trabalhamos com evidências, indicadores e metas mensuráveis
+          </h2>
+          <p class="mt-3 text-base text-e3-slate leading-relaxed">
+            Nós começamos entendendo a realidade real do seu negócio, registramos a situação atual e construímos ações executáveis pela sua equipe.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl border warm-hairline shadow-apple-md p-6">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-e3-ink text-white font-display font-extrabold text-xs tabular-nums">1</span>
+            <h3 class="mt-4 font-display font-bold text-lg text-e3-ink">Processo antes de IA</h3>
+            <p class="mt-2 text-xs sm:text-sm text-e3-slate leading-relaxed">
+              Primeiro arrumamos o fluxo de trabalho e eliminamos retrabalho. Tecnologia e automação entram somente onde reduzem tempo ou custo de verdade.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border warm-hairline shadow-apple-md p-6">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-e3-blue text-white font-display font-extrabold text-xs tabular-nums">2</span>
+            <h3 class="mt-4 font-display font-bold text-lg text-e3-ink">Linha de base real</h3>
+            <p class="mt-2 text-xs sm:text-sm text-e3-slate leading-relaxed">
+              Anotamos como os números estão antes de mexer em qualquer rotina. Assim você mede a evolução com critério, sem achismo.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border warm-hairline shadow-apple-md p-6">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-e3-ink text-white font-display font-extrabold text-xs tabular-nums">3</span>
+            <h3 class="mt-4 font-display font-bold text-lg text-e3-ink">Supervisão humana</h3>
+            <p class="mt-2 text-xs sm:text-sm text-e3-slate leading-relaxed">
+              Cada recomendação técnica passa por critério prático de gestão. Você mantém o controle das decisões comerciais e financeiras.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border warm-hairline shadow-apple-md p-6">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-e3-emerald text-white font-display font-extrabold text-xs tabular-nums">4</span>
+            <h3 class="mt-4 font-display font-bold text-lg text-e3-ink">Sigilo e uso restrito</h3>
+            <p class="mt-2 text-xs sm:text-sm text-e3-slate leading-relaxed">
+              Seus dados comerciais e financeiros ficam sob compromisso formal de confidencialidade e uso restrito ao escopo contratado.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 5: CREDIBILIDADE EM BLOCO GRAFITE PROFUNDO (#1D1D1F)            -->
+    <!-- ===================================================================== -->
+    <section id="quem-conduz" class="dark-surface relative overflow-hidden py-20 sm:py-28 bg-[#1D1D1F] text-white border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-3.5">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0" aria-hidden="true">
+                <rect x="1" y="1" width="34" height="34" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+                <rect x="8.5" y="18" width="4.5" height="10" rx="2" fill="#1D1D1F"/>
+                <rect x="15.75" y="13" width="4.5" height="15" rx="2" fill="#1D1D1F"/>
+                <rect x="23" y="8" width="4.5" height="20" rx="2" fill="#0066CC"/>
+              </svg>
+              <span class="text-[11px] font-bold tracking-[0.14em] text-[#3898FF] uppercase">
+                QUEM CONDUZ A ENTREGA
+              </span>
+            </div>
+
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight">
+              Experiência prática em vendas e operação, direto com quem lidera seu projeto
+            </h2>
+
+            <div class="space-y-4 text-base sm:text-lg text-neutral-200 leading-relaxed">
+              <p>
+                O Método E3 nasceu da nossa experiência prática em gestão comercial, estruturação de operações e melhoria de processos em empresas de serviços e comércio. Nós vimos o mesmo padrão se repetir várias vezes: empresários que trabalham cada vez mais horas, mas perdem margem por falta de rotina comercial, processos claros e indicadores simples.
+              </p>
+              <p>
+                Aqui você recebe análise real da operação e execução acompanhada pela nossa equipe, com transparência total sobre o que é viável fazer dentro da realidade da sua empresa. Ainda estamos em consolidação de cases públicos da marca E3, por isso provamos valor pelo rigor do método, pela clareza do diagnóstico e por entregas objetivas.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-white/[0.06] border border-white/15 p-6 sm:p-8 space-y-5">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-neutral-400">Responsável técnico pela entrega</span>
+                <p id="leader-name-display" class="mt-1.5 font-display font-bold text-xl text-white">
+                  Especialista líder Método E3
+                </p>
+
+              </div>
+
+              <div class="pt-5 border-t border-white/12">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-neutral-400">Atuação</span>
+                <p class="mt-1.5 text-sm text-neutral-200 font-medium leading-relaxed">
+                  Empresas de comércio, distribuição, indústria e serviços B2B
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 6: 3 FASES, 10 ETAPAS E MATRIZ DE PRIORIZAÇÃO (MALHA 18%)       -->
+    <!-- ===================================================================== -->
+    <section class="relative overflow-hidden py-20 sm:py-28 bg-e3-stone architectural-grid-visible border-b warm-hairline">
+      <!-- Marca d'água E3 visível a 18% de opacidade em todas as telas -->
+      <svg class="pointer-events-none select-none absolute -right-12 top-10 w-[440px] h-[440px] opacity-[0.18]" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" rx="8" stroke="#D6D5CE" stroke-width="0.9"/>
+        <rect x="8.5" y="18" width="4.5" height="10" rx="2" fill="#D6D5CE"/>
+        <rect x="15.75" y="13" width="4.5" height="15" rx="2" fill="#C7C5BC"/>
+        <rect x="23" y="8" width="4.5" height="20" rx="2" fill="#93C5FD"/>
+      </svg>
+      <svg class="pointer-events-none select-none absolute -left-14 bottom-10 w-[360px] h-[360px] opacity-[0.18]" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect x="8.5" y="18" width="4.5" height="10" rx="2" fill="#D6D5CE"/>
+        <rect x="15.75" y="13" width="4.5" height="15" rx="2" fill="#C7C5BC"/>
+        <rect x="23" y="8" width="4.5" height="20" rx="2" fill="#93C5FD"/>
+      </svg>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-[0.14em] text-e3-blue">
+            Mecanismo da solução
+          </span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl text-e3-ink tracking-tight leading-tight">
+            3 fases e 10 etapas para sair do improviso até o controle
+          </h2>
+          <p class="mt-3 text-base text-e3-ink/90 leading-relaxed">
+            Cada etapa tem entregável claro para a sua equipe executar sem travar o dia a dia da empresa.
+          </p>
+        </div>
+
+        <!-- 3 Fases em Cartões Translúcidos -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="glass-warm rounded-3xl border warm-hairline shadow-apple-md p-6 sm:p-7">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200">
+              Fase 1 • Investigação (Etapas 1 a 3)
+            </span>
+            <ul class="mt-5 space-y-3 text-sm text-e3-ink font-medium">
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-amber-700 tabular-nums">1.</span><span>Entrevista com o gestor</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-amber-700 tabular-nums">2.</span><span>Levantamento de fluxo comercial e operacional</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-amber-700 tabular-nums">3.</span><span>Registro da linha de base atual</span></li>
+            </ul>
+          </div>
+
+          <div class="glass-warm rounded-3xl border warm-hairline shadow-apple-md p-6 sm:p-7">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-blue-50 text-e3-blue border border-blue-200">
+              Fase 2 • Estruturação (Etapas 4 a 7)
+            </span>
+            <ul class="mt-5 space-y-3 text-sm text-e3-ink font-medium">
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-e3-blue tabular-nums">4.</span><span>Mapa de gargalos e desperdícios</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-e3-blue tabular-nums">5.</span><span>Priorização por impacto e viabilidade</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-e3-blue tabular-nums">6.</span><span>Redesenho dos processos críticos</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-e3-blue tabular-nums">7.</span><span>Rotina comercial e painel de indicadores</span></li>
+            </ul>
+          </div>
+
+          <div class="glass-warm rounded-3xl border warm-hairline shadow-apple-md p-6 sm:p-7">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-50 text-emerald-800 border border-emerald-200">
+              Fase 3 • Execução e controle (Etapas 8 a 10)
+            </span>
+            <ul class="mt-5 space-y-3 text-sm text-e3-ink font-medium">
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-e3-emerald tabular-nums">8.</span><span>Implantação acompanhada</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-e3-emerald tabular-nums">9.</span><span>Revisão semanal ou mensal com indicadores</span></li>
+              <li class="flex items-start gap-2.5"><span class="font-display font-extrabold text-e3-emerald tabular-nums">10.</span><span>Recomendações de automação onde houver retorno</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Matriz de Priorização E3 (Vermelho -> Laranja -> Âmbar -> Azul -> Verde) -->
+        <div class="glass-warm rounded-3xl border warm-hairline shadow-apple-lg p-6 sm:p-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5 space-y-4">
+              <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-e3-ink tracking-tight">
+                Matriz de priorização E3
+              </h3>
+              <p class="text-sm text-e3-slate leading-relaxed">
+                Pesos internos do nosso critério de priorização (somam 100%, sem representar média de mercado).
+              </p>
+
+            </div>
+
+            <div class="lg:col-span-7 bg-white rounded-2xl border warm-hairline shadow-apple-sm p-5 sm:p-7 space-y-4">
+              <!-- 30% Vermelho -->
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm mb-1.5">
+                  <span class="font-bold text-e3-ink">30% • Gargalos comerciais e propostas sem retorno</span>
+                  <span class="text-[11px] font-bold text-e3-red shrink-0">Prioridade 1</span>
+                </div>
+                <div class="w-full h-3 bg-e3-alabaster rounded-full overflow-hidden border warm-hairline">
+                  <div class="h-full rounded-full bg-[#DC2626]" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <!-- 25% Laranja -->
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm mb-1.5">
+                  <span class="font-bold text-e3-ink">25% • Retrabalho e falhas em processos críticos</span>
+                  <span class="text-[11px] font-bold text-e3-orange shrink-0">Prioridade 2</span>
+                </div>
+                <div class="w-full h-3 bg-e3-alabaster rounded-full overflow-hidden border warm-hairline">
+                  <div class="h-full rounded-full bg-[#EA580C]" style="width: 83%"></div>
+                </div>
+              </div>
+
+              <!-- 20% Âmbar -->
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm mb-1.5">
+                  <span class="font-bold text-e3-ink">20% • Desperdícios operacionais e custos ocultos</span>
+                  <span class="text-[11px] font-bold text-e3-amber shrink-0">Prioridade 3</span>
+                </div>
+                <div class="w-full h-3 bg-e3-alabaster rounded-full overflow-hidden border warm-hairline">
+                  <div class="h-full rounded-full bg-[#D97706]" style="width: 67%"></div>
+                </div>
+              </div>
+
+              <!-- 15% Azul -->
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm mb-1.5">
+                  <span class="font-bold text-e3-ink">15% • Falta de indicadores e controles gerenciais</span>
+                  <span class="text-[11px] font-bold text-e3-blue shrink-0">Estruturação</span>
+                </div>
+                <div class="w-full h-3 bg-e3-alabaster rounded-full overflow-hidden border warm-hairline">
+                  <div class="h-full rounded-full bg-[#0066CC]" style="width: 50%"></div>
+                </div>
+              </div>
+
+              <!-- 10% Verde -->
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs sm:text-sm mb-1.5">
+                  <span class="font-bold text-e3-ink">10% • Automação e IA aplicada após processo pronto</span>
+                  <span class="text-[11px] font-bold text-e3-emerald shrink-0">Otimização</span>
+                </div>
+                <div class="w-full h-3 bg-e3-alabaster rounded-full overflow-hidden border warm-hairline">
+                  <div class="h-full rounded-full bg-[#15803D]" style="width: 34%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 7: TRANSIÇÃO E OFERTA: 3 SOLUÇÕES INDEPENDENTES                 -->
+    <!-- ===================================================================== -->
+    <section id="solucoes" class="py-20 sm:py-28 bg-e3-alabaster border-b warm-hairline scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-[0.14em] text-e3-blue">
+            Transição e oferta
+          </span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl text-e3-ink tracking-tight leading-tight">
+            3 formatos independentes para atacar o gargalo que mais pesa hoje
+          </h2>
+          <p class="mt-4 text-base font-medium text-e3-ink leading-relaxed bg-white rounded-2xl border warm-hairline p-4 shadow-apple-sm">
+            Você pode contratar cada solução separadamente, conforme a necessidade e o momento da sua empresa. Se fizer sentido depois, você pode avançar para a próxima etapa.
+          </p>
+
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+
+          <!-- CARD 1: E3 RAIO-X EMPRESARIAL (ÂMBAR #D97706) -->
+          <article id="card-offer-raiox" class="relative bg-white rounded-3xl border border-amber-200/90 shadow-offer-amber overflow-hidden flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+            <div class="h-2 w-full bg-gradient-to-r from-amber-500 to-amber-600"></div>
+
+            <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200">
+                    ANÁLISE E DIAGNÓSTICO
+                  </span>
+                </div>
+
+                <!-- SVG customizado: gráfico decrescente de desperdícios e lupa -->
+                <div class="mt-5 rounded-2xl bg-[#FFFBEB]/85 border border-amber-200/70 p-4">
+                  <svg class="w-full h-32" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico decrescente de desperdícios e lupa">
+                    <line x1="16" y1="24" x2="304" y2="24" stroke="#FDE68A" stroke-width="1" stroke-dasharray="3 3"/>
+                    <line x1="16" y1="56" x2="304" y2="56" stroke="#FDE68A" stroke-width="1" stroke-dasharray="3 3"/>
+                    <line x1="16" y1="88" x2="304" y2="88" stroke="#FDE68A" stroke-width="1" stroke-dasharray="3 3"/>
+                    <rect x="28" y="26" width="26" height="62" rx="5" fill="#FCD34D" opacity="0.6"/>
+                    <rect x="74" y="42" width="26" height="46" rx="5" fill="#FBBF24" opacity="0.78"/>
+                    <rect x="120" y="56" width="26" height="32" rx="5" fill="#F59E0B" opacity="0.9"/>
+                    <rect x="166" y="68" width="26" height="20" rx="5" fill="#D97706"/>
+                    <path d="M41 24 L87 38 L133 52 L179 65" stroke="#B45309" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="41" cy="24" r="3.5" fill="#B45309"/>
+                    <circle cx="87" cy="38" r="3.5" fill="#B45309"/>
+                    <circle cx="133" cy="52" r="3.5" fill="#B45309"/>
+                    <circle cx="179" cy="65" r="4" fill="#FFFFFF" stroke="#B45309" stroke-width="2.5"/>
+                    <circle cx="250" cy="48" r="22" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+                    <path d="M242 48 L248 54 L259 42" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <line x1="266" y1="64" x2="282" y2="80" stroke="#1D1D1F" stroke-width="3.5" stroke-linecap="round"/>
+                    <rect x="16" y="96" width="188" height="18" rx="9" fill="#FEF3C7"/>
+                    <text x="26" y="108" fill="#92400E" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">DIAGNÓSTICO DE GARGALOS E CUSTOS</text>
+                  </svg>
+                </div>
+
+                <h3 class="mt-5 font-display font-extrabold text-2xl text-e3-ink">
+                  E3 Raio-X Empresarial
+                </h3>
+                <p class="mt-2 text-xs sm:text-sm text-e3-ink font-medium leading-relaxed">
+                  Saiba exatamente onde sua empresa perde tempo, dinheiro e vendas, e quais 3 ações atacam o problema primeiro
+                </p>
+
+                <div class="mt-5 pb-4 border-b warm-hairline">
+                  <span class="font-display font-extrabold text-3xl text-e3-ink tabular-nums">R$ 1.490</span>
+                  <span class="text-xs font-semibold text-amber-800 ml-1">• pagamento único</span>
+                  <div class="mt-2">
+                    <span id="rebate-badge-display" class="inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full leading-snug">Possibilidade de abater no E3 Performance em até 15 dias</span>
+                  </div>
+                </div>
+
+                <ul class="mt-5 space-y-2 text-xs sm:text-sm text-e3-ink">
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">&bull;</span><span>Entrevista estruturada com o gestor (até 90 min)</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">&bull;</span><span>Avaliação do funil comercial e retorno de orçamentos</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">&bull;</span><span>Análise do fluxo de atendimento e retrabalhos operacionais</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">&bull;</span><span>Avaliação da produtividade da equipe e controles atuais</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">&bull;</span><span>Mapeamento de até 5 oportunidades fundamentadas</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">&bull;</span><span>Matriz com as 3 ações de maior impacto e viabilidade</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">&bull;</span><span>Relatório executivo e reunião de apresentação (prazo estimado: 7 dias úteis)</span></li>
+                </ul>
+              </div>
+
+              <div class="mt-7 pt-5 border-t warm-hairline space-y-4">
+                <p class="text-[11px] text-e3-slate leading-relaxed">
+                  <strong class="text-e3-ink">Garantia operacional:</strong> Revisão complementar sem custo se o relatório apresentar menos de 3 oportunidades fundamentadas. Se ainda assim o escopo continuar incompleto, fazemos reembolso conforme contrato.
+                </p>
+                <a
+                  href="#"
+                  data-wa-offer="E3 Raio-X Empresarial (R$ 1.490)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center bg-e3-green hover:bg-e3-greenHover text-white font-bold text-xs sm:text-sm px-5 py-3.5 rounded-full shadow-apple-sm transition-colors text-center"
+                >
+                  Agendar conversa de 15 min sobre o Raio-X
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2: E3 PERFORMANCE (AZUL #0066CC) -->
+          <article id="card-offer-performance" class="relative bg-white rounded-3xl border-2 border-e3-blue shadow-offer-blue overflow-hidden flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+            <div class="h-2.5 w-full bg-gradient-to-r from-[#0066CC] to-[#0052A3]"></div>
+
+            <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-blue-50 text-e3-blue border border-blue-200">
+                    EXECUÇÃO EM 30 DIAS
+                  </span>
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-e3-blue text-white">
+                    Foco em execução 30 dias
+                  </span>
+                </div>
+
+                <!-- SVG customizado: gráfico ascendente de produtividade e fluxo -->
+                <div class="mt-5 rounded-2xl bg-[#EFF6FF]/75 border border-blue-200/80 p-4">
+                  <svg class="w-full h-32" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico ascendente de produtividade e fluxo">
+                    <line x1="16" y1="24" x2="304" y2="24" stroke="#BFDBFE" stroke-width="1" stroke-dasharray="3 3"/>
+                    <line x1="16" y1="56" x2="304" y2="56" stroke="#BFDBFE" stroke-width="1" stroke-dasharray="3 3"/>
+                    <line x1="16" y1="88" x2="304" y2="88" stroke="#BFDBFE" stroke-width="1" stroke-dasharray="3 3"/>
+                    <rect x="28" y="66" width="26" height="22" rx="5" fill="#93C5FD" opacity="0.65"/>
+                    <rect x="74" y="52" width="26" height="36" rx="5" fill="#60A5FA" opacity="0.8"/>
+                    <rect x="120" y="36" width="26" height="52" rx="5" fill="#2563EB" opacity="0.9"/>
+                    <rect x="166" y="20" width="26" height="68" rx="5" fill="#0066CC"/>
+                    <path d="M41 62 L87 48 L133 32 L179 16" stroke="#0052A3" stroke-width="2.5" stroke-linecap="round"/>
+                    <polygon points="179,11 184,21 174,21" fill="#0052A3"/>
+                    <rect x="216" y="22" width="76" height="16" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="1.5"/>
+                    <circle cx="226" cy="30" r="3" fill="#0066CC"/>
+                    <line x1="234" y1="30" x2="282" y2="30" stroke="#93C5FD" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="216" y="46" width="76" height="16" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="1.5"/>
+                    <circle cx="226" cy="54" r="3" fill="#0066CC"/>
+                    <line x1="234" y1="54" x2="282" y2="54" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="216" y="70" width="76" height="16" rx="6" fill="#0066CC"/>
+                    <circle cx="226" cy="78" r="3" fill="#FFFFFF"/>
+                    <line x1="234" y1="78" x2="282" y2="78" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="16" y="96" width="188" height="18" rx="9" fill="#DBEAFE"/>
+                    <text x="26" y="108" fill="#1E40AF" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">PROCESSOS E ROTINA COMERCIAL ATIVA</text>
+                  </svg>
+                </div>
+
+                <h3 class="mt-5 font-display font-extrabold text-2xl text-e3-ink">
+                  E3 Performance
+                </h3>
+                <p class="mt-2 text-xs sm:text-sm text-e3-ink font-medium leading-relaxed">
+                  Converta os principais gargalos em processos escritos, rotina comercial ativa e painel funcionando em 30 dias
+                </p>
+
+                <div class="mt-5 pb-4 border-b warm-hairline">
+                  <span class="font-display font-extrabold text-3xl text-e3-ink tabular-nums">R$ 4.900</span>
+                  <span class="text-xs font-semibold text-e3-blue ml-1">• projeto fechado de 30 dias</span>
+                </div>
+
+                <ul class="mt-5 space-y-2 text-xs sm:text-sm text-e3-ink">
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Diagnóstico inicial e registro da linha de base</span></li>
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Mapeamento e redesenho de até 3 processos prioritários</span></li>
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Definição de metas e indicadores comerciais objetivos</span></li>
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Implantação da rotina diária de acompanhamento de propostas</span></li>
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Plano prático para reativar clientes inativos</span></li>
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Painel básico de indicadores gerenciais</span></li>
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Plano de ação com responsáveis, prazos e reunião semanal por 30 dias</span></li>
+                  <li class="flex items-start gap-2"><span class="text-e3-blue font-bold">&bull;</span><span>Relatório final comparando o antes e o depois</span></li>
+                </ul>
+              </div>
+
+              <div class="mt-7 pt-5 border-t warm-hairline space-y-4">
+                <p class="text-[11px] text-e3-slate leading-relaxed">
+                  <strong class="text-e3-ink">Garantia operacional:</strong> Extensão sem custo por até 15 dias corridos se alguma entrega atrasar por nossa responsabilidade.
+                </p>
+                <a
+                  href="#"
+                  data-wa-offer="E3 Performance (R$ 4.900)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center bg-e3-green hover:bg-e3-greenHover text-white font-bold text-xs sm:text-sm px-5 py-3.5 rounded-full shadow-apple-sm transition-colors text-center"
+                >
+                  Agendar conversa de 15 min sobre o Performance
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3: E3 GESTÃO INTELIGENTE (VERDE ESMERALDA #15803D) -->
+          <article id="card-offer-gestao" class="relative bg-white rounded-3xl border border-emerald-200/90 shadow-offer-emerald overflow-hidden flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+            <div class="h-2 w-full bg-gradient-to-r from-emerald-600 to-emerald-700"></div>
+
+            <div class="p-7 sm:p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-50 text-emerald-800 border border-emerald-200">
+                    CONTROLE CONTÍNUO
+                  </span>
+                </div>
+
+                <!-- SVG customizado: dashboard executivo -->
+                <div class="mt-5 rounded-2xl bg-[#ECFDF5]/75 border border-emerald-200/70 p-4">
+                  <svg class="w-full h-32" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dashboard executivo com indicadores">
+                    <rect x="18" y="14" width="284" height="76" rx="10" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5"/>
+                    <rect x="28" y="22" width="54" height="24" rx="5" fill="#ECFDF5"/>
+                    <text x="34" y="32" fill="#065F46" font-family="Inter, sans-serif" font-size="7" font-weight="700">MARGEM</text>
+                    <text x="34" y="42" fill="#15803D" font-family="Inter, sans-serif" font-size="9" font-weight="800">CONTROLADA</text>
+                    <rect x="88" y="22" width="54" height="24" rx="5" fill="#ECFDF5"/>
+                    <text x="94" y="32" fill="#065F46" font-family="Inter, sans-serif" font-size="7" font-weight="700">FUNIL</text>
+                    <text x="94" y="42" fill="#15803D" font-family="Inter, sans-serif" font-size="9" font-weight="800">ATIVO</text>
+                    <rect x="148" y="22" width="54" height="24" rx="5" fill="#ECFDF5"/>
+                    <text x="154" y="32" fill="#065F46" font-family="Inter, sans-serif" font-size="7" font-weight="700">METAS</text>
+                    <text x="154" y="42" fill="#15803D" font-family="Inter, sans-serif" font-size="9" font-weight="800">5/5 KPIs</text>
+                    <path d="M30 78 L58 72 L86 74 L114 63 L142 65 L170 55 L198 52" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="198" cy="52" r="3.5" fill="#16A34A"/>
+                    <path d="M226 68 A 28 28 0 0 1 282 68" stroke="#D1FAE5" stroke-width="7" stroke-linecap="round"/>
+                    <path d="M226 68 A 28 28 0 0 1 274 48" stroke="#15803D" stroke-width="7" stroke-linecap="round"/>
+                    <circle cx="254" cy="68" r="4" fill="#1D1D1F"/>
+                    <line x1="254" y1="68" x2="270" y2="51" stroke="#1D1D1F" stroke-width="2.2" stroke-linecap="round"/>
+                    <rect x="16" y="96" width="188" height="18" rx="9" fill="#D1FAE5"/>
+                    <text x="26" y="108" fill="#065F46" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">5 INDICADORES MONITORADOS / MÊS</text>
+                  </svg>
+                </div>
+
+                <h3 class="mt-5 font-display font-extrabold text-2xl text-e3-ink">
+                  E3 Gestão Inteligente
+                </h3>
+                <p class="mt-2 text-xs sm:text-sm text-e3-ink font-medium leading-relaxed">
+                  Mantenha até 5 indicadores sob controle todo mês e corte novos desperdícios antes que comam sua margem
+                </p>
+
+                <div class="mt-5 pb-4 border-b warm-hairline">
+                  <span class="font-display font-extrabold text-3xl text-e3-ink tabular-nums">R$ 3.300/mês</span>
+                  <span class="block text-xs font-semibold text-emerald-800 mt-1">• contrato inicial de 3 meses</span>
+                </div>
+
+                <ul class="mt-5 space-y-2 text-xs sm:text-sm text-e3-ink">
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">&bull;</span><span>Alinhamento mensal de prioridades com o decisor</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">&bull;</span><span>Monitoramento de até 5 indicadores estratégicos</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">&bull;</span><span>1 reunião mensal de análise crítica de gestão</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">&bull;</span><span>Acompanhamento da produtividade comercial e operacional</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">&bull;</span><span>Monitoramento ativo do plano de ação para manter a rotina viva</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">&bull;</span><span>Busca recorrente por desperdícios e oportunidades de corte de custo</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">&bull;</span><span>Recomendações práticas de automação ou IA apenas onde houver retorno viável</span></li>
+                </ul>
+              </div>
+
+              <div class="mt-7 pt-5 border-t warm-hairline space-y-4">
+                <p class="text-[11px] text-e3-slate leading-relaxed">
+                  <strong class="text-e3-ink">Garantia operacional:</strong> Reposição integral de reuniões ou relatórios pendentes por nossa falha. Ao fim dos primeiros 30 dias, caso o escopo não seja cumprido, você pode cancelar sem pagar as 2 mensalidades restantes.
+                </p>
+                <a
+                  href="#"
+                  data-wa-offer="E3 Gestão Inteligente (R$ 3.300/mês)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center bg-e3-green hover:bg-e3-greenHover text-white font-bold text-xs sm:text-sm px-5 py-3.5 rounded-full shadow-apple-sm transition-colors text-center"
+                >
+                  Agendar conversa de 15 min sobre Gestão Inteligente
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEÇÃO 8: CTA FINAL EM BLOCO GRAFITE PROFUNDO (#1D1D1F)                -->
+    <!-- ===================================================================== -->
+    <section class="dark-surface py-20 sm:py-28 bg-[#1D1D1F] text-white border-b border-white/10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight">
+          Veja em 15 minutos qual é o próximo passo mais lógico para a sua operação
+        </h2>
+        <p class="mt-4 text-sm sm:text-base text-neutral-300 max-w-2xl mx-auto leading-relaxed">
+          Você traz o resultado do seu diagnóstico ou o principal gargalo que hoje trava sua equipe. Nós mostramos em 15 minutos se faz sentido atuar agora e qual oferta cabe no momento da sua empresa, sem pressão para fechar contrato.
+        </p>
+
+        <!-- Seletor rápido de preferência de horário (2 pílulas estilizadas) -->
+        <div class="mt-8 bg-white/[0.06] border border-white/15 rounded-3xl p-5 sm:p-6 max-w-xl mx-auto space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <span class="block text-[11px] font-bold uppercase tracking-wider text-neutral-400 mb-2">Dia preferido</span>
+              <div class="grid grid-cols-2 gap-2" role="group" aria-label="Dia preferido">
+                <button type="button" data-day="Terça-feira" class="slot-day-btn px-3 py-2.5 rounded-full text-xs font-bold bg-e3-blue text-white transition-all">
+                  Terça-feira
+                </button>
+                <button type="button" data-day="Quinta-feira" class="slot-day-btn px-3 py-2.5 rounded-full text-xs font-semibold bg-white/10 text-neutral-200 hover:bg-white/20 transition-all">
+                  Quinta-feira
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-[11px] font-bold uppercase tracking-wider text-neutral-400 mb-2">Turno preferido</span>
+              <div class="grid grid-cols-2 gap-2" role="group" aria-label="Turno preferido">
+                <button type="button" data-shift="Manhã" class="slot-shift-btn px-3 py-2.5 rounded-full text-xs font-bold bg-e3-blue text-white transition-all">
+                  Manhã
+                </button>
+                <button type="button" data-shift="Tarde" class="slot-shift-btn px-3 py-2.5 rounded-full text-xs font-semibold bg-white/10 text-neutral-200 hover:bg-white/20 transition-all">
+                  Tarde
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <a
+            id="final-wa-cta"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2.5 bg-e3-green hover:bg-e3-greenHover text-white font-bold text-sm sm:text-base px-8 py-4 rounded-full shadow-lg transition-all"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.477 1.332 4.992L2 22l5.176-1.355a9.926 9.926 0 0 0 4.855 1.266h.004c5.512 0 9.965-4.453 9.965-9.969A9.93 9.93 0 0 0 19.08 4.91 9.914 9.914 0 0 0 12.031 2zm5.816 14.273c-.246.691-1.43 1.324-1.984 1.406-.508.074-1.148.105-1.855-.117-.43-.137-.98-.32-1.688-.625-2.969-1.281-4.906-4.273-5.055-4.473-.148-.199-1.207-1.605-1.207-3.063 0-1.457.762-2.172 1.031-2.469.27-.297.59-.371.785-.371.195 0 .391.004.563.012.18.008.422-.07.66.504.246.594.836 2.043.91 2.191.074.148.121.32.023.516-.098.199-.148.32-.293.492-.148.172-.312.383-.445.516-.148.148-.305.309-.133.605.172.297.766 1.262 1.645 2.043 1.133 1.008 2.086 1.32 2.383 1.469.297.148.469.125.641-.074.172-.199.738-.859.934-1.156.195-.297.391-.246.66-.148.27.098 1.719.813 2.012.961.297.148.492.223.566.344.074.125.074.715-.172 1.406z"/>
+            </svg>
+            <span>Marcar conversa de 15 min no WhatsApp</span>
+          </a>
+        </div>
+
+        <p class="mt-5 text-xs text-neutral-400">
+          Atendimento direto pelo WhatsApp +55 71 98880-9050 • Agenda semanal limitada conforme disponibilidade real
+          <span class="review-badge review-badge-dark ml-1">⚠️ a confirmar teto mensal</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- RODAPÉ                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-white py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b warm-hairline">
+        <div class="md:col-span-5">
+          <div class="inline-flex items-center gap-3">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0" aria-hidden="true">
+              <rect x="1" y="1" width="34" height="34" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+              <rect x="8.5" y="18" width="4.5" height="10" rx="2" fill="#1D1D1F"/>
+              <rect x="15.75" y="13" width="4.5" height="15" rx="2" fill="#1D1D1F"/>
+              <rect x="23" y="8" width="4.5" height="20" rx="2" fill="#0066CC"/>
+            </svg>
+            <div>
+              <p class="font-display font-extrabold text-base text-e3-ink tracking-tight leading-none">
+                Método E3: Eficiência, Evolução e Escala
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-e3-ink">WhatsApp</h3>
+          <p class="mt-2 text-sm text-e3-slate">
+            <a id="footer-wa-link" href="https://wa.me/5571988809050" target="_blank" rel="noopener noreferrer" class="font-bold text-e3-ink hover:text-e3-blue underline underline-offset-4 tabular-nums">
+              +55 71 98880-9050
+            </a>
+          </p>
+        </div>
+
+        <div class="md:col-span-4">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-e3-ink">Endereço comercial</h3>
+          <p id="footer-address" class="mt-2 text-xs sm:text-sm text-e3-slate leading-relaxed">
+            Avenida Tancredo Neves, nº 2539 - Edf. CEO Salvador Shopping - Torre Nova Iorque - Sala 2510, Salvador/BA - CEP: 41820-021
+          </p>
+
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-e3-muted">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <p>&copy; 2026 Método E3: Eficiência, Evolução e Escala.</p>
+        </div>
+        <p class="max-w-lg sm:text-right">
+          Seus dados são enviados voluntariamente apenas quando o lead inicia conversa no WhatsApp.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: DIAGNÓSTICO, CARROSSEL, WHATSAPP E WEBHOOK               -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // 1. Configuração global fixa no código (sem painel público/?config=1)
+      const DEFAULT_CONFIG = {
+        whatsappNumber: '5571988809050',
+        showReviewBadges: true,
+        leaderName: 'Especialista líder Método E3',
+        commercialAddress: 'Avenida Tancredo Neves, nº 2539 - Edf. CEO Salvador Shopping - Torre Nova Iorque - Sala 2510, Salvador/BA - CEP: 41820-021',
+        rebateRule: 'Possibilidade de abater no E3 Performance em até 15 dias',
+        webhookUrl: 'https://script.google.com/macros/s/AKfycbyHKzAKwqoPB0i1Sd2MTHTWr0WT55tZBGcAqUp4dW05p9OIoXhfCtxoG6gk4FfVdy1i/exec'
+      };
+
+      window.E3_CONFIG = Object.assign({}, DEFAULT_CONFIG);
+
+      function applyConfigToDOM() {
+        document.body.classList.toggle('hide-review-badges', !window.E3_CONFIG.showReviewBadges);
+
+        const leaderEl = document.getElementById('leader-name-display');
+        if (leaderEl) leaderEl.textContent = window.E3_CONFIG.leaderName || DEFAULT_CONFIG.leaderName;
+
+        const addressEl = document.getElementById('footer-address');
+        if (addressEl) addressEl.textContent = window.E3_CONFIG.commercialAddress || DEFAULT_CONFIG.commercialAddress;
+
+        const rebateEl = document.getElementById('rebate-badge-display');
+        if (rebateEl) rebateEl.textContent = window.E3_CONFIG.rebateRule || DEFAULT_CONFIG.rebateRule;
+      }
+
+      // 2. Estado do agendamento rápido (Terça/Quinta + Manhã/Tarde)
+      const slotState = {
+        day: 'Terça-feira',
+        shift: 'Manhã'
+      };
+
+      function buildWhatsAppUrl(message) {
+        return `https://wa.me/${window.E3_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+      }
+
+      // 3. Diagnóstico Preliminar Gratuito (6 Dimensões, escala 1 a 5)
+      const DIMENSIONS = [
+        { num: '1', name: 'Acompanhamento de orçamentos e propostas enviadas', defaultScore: 2 },
+        { num: '2', name: 'Tempo de resposta ao cliente no WhatsApp e canais comerciais', defaultScore: 2 },
+        { num: '3', name: 'Rotina de reativação de clientes inativos', defaultScore: 2 },
+        { num: '4', name: 'Retrabalho e erros entre setores na operação', defaultScore: 3 },
+        { num: '5', name: 'Controle de custos, margem por serviço e desperdícios', defaultScore: 2 },
+        { num: '6', name: 'Indicadores claros para decidir com números reais', defaultScore: 2 }
+      ];
+
+      const diagState = {
+        scores: DIMENSIONS.map((d) => d.defaultScore)
+      };
+
+      const dimensionsListEl = document.getElementById('dimensions-list');
+
+      function renderDimensions() {
+        dimensionsListEl.innerHTML = DIMENSIONS.map((dim, idx) => {
+          const current = diagState.scores[idx];
+          const buttons = [1, 2, 3, 4, 5].map((val) => {
+            const active = current === val;
+            let activeClass = 'bg-e3-blue border-e3-blue text-white font-extrabold shadow-xs';
+            if (val <= 2) activeClass = 'bg-e3-red border-e3-red text-white font-extrabold shadow-xs';
+            else if (val === 3) activeClass = 'bg-e3-amber border-e3-amber text-white font-extrabold shadow-xs';
+            else if (val >= 4) activeClass = 'bg-e3-emerald border-e3-emerald text-white font-extrabold shadow-xs';
+
+            return `
+              <button
+                type="button"
+                data-dim-idx="${idx}"
+                data-val="${val}"
+                aria-pressed="${active ? 'true' : 'false'}"
+                class="score-btn py-2 px-1 rounded-xl border text-xs transition-all tabular-nums ${
+                  active
+                    ? activeClass
+                    : 'bg-e3-alabaster warm-hairline hover:bg-e3-stone text-e3-ink font-semibold'
+                }"
+              >
+                ${val}
+              </button>
+            `;
+          }).join('');
+
+          return `
+            <div class="rounded-2xl bg-e3-alabaster/80 border warm-hairline px-3.5 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <div class="min-w-0 sm:max-w-[60%]">
+                <p class="text-xs sm:text-[13px] font-semibold text-e3-ink leading-snug">
+                  <span class="font-extrabold text-e3-blue tabular-nums">${dim.num}.</span> ${dim.name}
+                </p>
+              </div>
+              <div class="grid grid-cols-5 gap-1.5 sm:w-[38%] shrink-0" role="group" aria-label="Nota para ${dim.name}">
+                ${buttons}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        document.querySelectorAll('.score-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            diagState.scores[Number(btn.getAttribute('data-dim-idx'))] = Number(btn.getAttribute('data-val'));
+            renderDimensions();
+            updateDiagnosticUI();
+          });
+        });
+      }
+
+      function computeDiagnostic() {
+        const items = DIMENSIONS.map((d, i) => ({ name: d.name, score: diagState.scores[i] }));
+        const total = items.reduce((acc, it) => acc + it.score, 0);
+        const totalClamped = Math.min(Math.max(total, 6), 30);
+        const pct = Math.round(5 + ((totalClamped - 6) / 24) * 95);
+        const worstTwo = [...items].sort((a, b) => a.score - b.score).slice(0, 2);
+
+        let rec;
+        if (total <= 14) {
+          rec = {
+            band: 'Faixa Crítica',
+            badgeClass: 'bg-red-50 border border-red-200 text-e3-red',
+            offerName: 'E3 Raio-X Empresarial',
+            priceHtml: 'R$ 1.490 <span class="text-xs font-semibold text-e3-muted">• pagamento único</span>',
+            borderClass: 'border-amber-500 shadow-offer-amber',
+            pillClass: 'bg-amber-50 text-amber-800',
+            headline: 'Sua operação mostra vazamento claro de receita e tempo',
+            body: 'Nos dados que você marcou, há sinal forte de orçamentos esfriando, retrabalho e decisões sem base numérica. Antes de comprar sistema novo ou contratar mais gente, nós recomendamos mapear onde o dinheiro sai primeiro com o E3 Raio-X Empresarial.',
+            deliverables: [
+              'Entrevista estruturada com o gestor (até 90 min)',
+              'Avaliação do funil comercial e retorno de orçamentos',
+              'Mapeamento de até 5 oportunidades fundamentadas',
+              'Matriz com as 3 ações de maior impacto e viabilidade'
+            ]
+          };
+        } else if (total <= 22) {
+          rec = {
+            band: 'Faixa em Estruturação',
+            badgeClass: 'bg-amber-50 border border-amber-200 text-amber-800',
+            offerName: 'E3 Performance',
+            priceHtml: 'R$ 4.900 <span class="text-xs font-semibold text-e3-muted">• projeto fechado de 30 dias</span>',
+            borderClass: 'border-e3-blue shadow-offer-blue',
+            pillClass: 'bg-blue-50 text-e3-blue',
+            headline: 'Sua empresa fatura, mas depende de esforço manual para entregar',
+            body: 'Sua operação já roda, porém ainda trava em controles soltos e rotinas que morrem na mão de poucas pessoas. O caminho mais direto é redesenhar até 3 processos críticos e instalar rotina comercial semanal em 30 dias com o E3 Performance.',
+            deliverables: [
+              'Redesenho de até 3 processos prioritários',
+              'Implantação da rotina diária de acompanhamento de propostas',
+              'Plano prático para reativar clientes inativos',
+              'Painel básico de indicadores e reunião semanal por 30 dias'
+            ]
+          };
+        } else {
+          rec = {
+            band: 'Faixa Estruturada',
+            badgeClass: 'bg-emerald-50 border border-emerald-200 text-e3-emerald',
+            offerName: 'E3 Gestão Inteligente',
+            priceHtml: 'R$ 3.300/mês <span class="text-xs font-semibold text-e3-muted">• contrato inicial de 3 meses</span>',
+            borderClass: 'border-emerald-600 shadow-offer-emerald',
+            pillClass: 'bg-emerald-50 text-emerald-800',
+            headline: 'Sua base funciona, agora o ganho vem do controle mensal',
+            body: 'Os processos principais estão de pé. O próximo ganho de margem aparece quando nós acompanhamos até 5 indicadores estratégicos todo mês, corrigimos desvios cedo e indicamos automações apenas onde houver retorno comprovado.',
+            deliverables: [
+              'Monitoramento de até 5 indicadores estratégicos',
+              '1 reunião mensal de análise crítica de gestão',
+              'Busca recorrente por desperdícios e corte de custo',
+              'Automação ou IA apenas onde houver retorno viável'
+            ]
+          };
+        }
+
+        return { items, total, pct, worstTwo, rec };
+      }
+
+      function buildStructuredMessage(offerOverride) {
+        const snap = computeDiagnostic();
+        const chosenOffer = offerOverride || `${snap.rec.offerName}`;
+        const lines = [
+          'Olá! Fiz o diagnóstico de 2 min no site do Método E3 e gostaria de agendar uma conversa de 15 min (sem compromisso de contratar projeto).',
+          '',
+          `• Oferta de interesse: ${chosenOffer}`,
+          `• Resultado das 6 dimensões: ${snap.pct}% (${snap.rec.band})`,
+          `• 2 gargalos prioritários: ${snap.worstTwo[0].name} (nota ${snap.worstTwo[0].score}/5) e ${snap.worstTwo[1].name} (nota ${snap.worstTwo[1].score}/5)`,
+          `• Preferência de horário: ${slotState.day}, período da ${slotState.shift}.`,
+          '',
+          'Notas marcadas:',
+          ...snap.items.map((it, i) => `${i + 1}. ${it.name}: ${it.score}/5`)
+        ];
+        return lines.join('\n');
+      }
+
+      async function sendToWebhookIfConfigured() {
+        const url = window.E3_CONFIG.webhookUrl;
+        const note = document.getElementById('webhook-status-note');
+        if (!url) return;
+
+        const snap = computeDiagnostic();
+
+        if (note) {
+          note.textContent = 'Registrando diagnóstico na planilha...';
+          note.className = 'text-xs text-e3-muted font-semibold text-center';
+          note.classList.remove('hidden');
+        }
+
+        try {
+          const response = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              data: new Date().toISOString(),
+              pontuacao: snap.total,
+              pontuacao_total: `${snap.pct}%`,
+              percentual: snap.pct,
+              faixa: snap.rec.band,
+              oferta: snap.rec.offerName,
+              oferta_recomendada: snap.rec.offerName,
+              gargalo_1: `${snap.worstTwo[0].name} (${snap.worstTwo[0].score}/5)`,
+              gargalo_2: `${snap.worstTwo[1].name} (${snap.worstTwo[1].score}/5)`,
+              preferencia: `${slotState.day} (${slotState.shift})`
+            })
+          });
+
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+          }
+
+          const resultado = await response.json();
+          if (!resultado || resultado.ok !== true) {
+            throw new Error('Resposta inválida da planilha');
+          }
+
+          if (note) {
+            note.textContent = 'Diagnóstico registrado na planilha com sucesso.';
+            note.className = 'text-xs text-e3-green font-semibold text-center';
+            note.classList.remove('hidden');
+          }
+        } catch (e) {
+          if (note) {
+            note.textContent = 'Não foi possível confirmar o envio. Tente novamente.';
+            note.className = 'text-xs text-e3-red font-semibold text-center';
+            note.classList.remove('hidden');
+          }
+        }
+      }
+
+      function updateDiagnosticUI() {
+        const snap = computeDiagnostic();
+
+        document.getElementById('hero-mini-score').textContent = `${snap.pct}%`;
+        document.getElementById('live-pct').textContent = `${snap.pct}%`;
+
+        const bandBadge = document.getElementById('live-band-badge');
+        bandBadge.textContent = snap.rec.band;
+        bandBadge.className = `inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-bold ${snap.rec.badgeClass}`;
+
+        const markerPct = Math.max(5, Math.min(100, snap.pct));
+        document.getElementById('maturity-marker').style.left = `${markerPct}%`;
+
+        document.getElementById('live-bars-container').innerHTML = snap.items.map((it) => {
+          const w = (it.score / 5) * 100;
+          let color = 'bg-e3-blue';
+          if (it.score <= 2) color = 'bg-e3-red';
+          else if (it.score === 3) color = 'bg-e3-amber';
+          else if (it.score >= 4) color = 'bg-e3-emerald';
+          return `
+            <div>
+              <div class="flex justify-between gap-2 text-xs mb-1">
+                <span class="font-medium text-e3-ink truncate">${it.name}</span>
+                <span class="font-bold text-e3-ink tabular-nums shrink-0">${it.score}/5</span>
+              </div>
+              <div class="w-full h-2 bg-white rounded-full overflow-hidden border warm-hairline">
+                <div class="h-full rounded-full transition-all duration-300 ${color}" style="width: ${w}%"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        document.getElementById('live-bottlenecks').innerHTML = snap.worstTwo.map((b, i) => `
+          <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-white border ${i === 0 ? 'border-red-200' : 'border-amber-200'} text-xs">
+            <span class="font-bold text-e3-ink truncate">${i + 1}. ${b.name}</span>
+            <span class="font-extrabold ${i === 0 ? 'text-e3-red' : 'text-e3-amber'} tabular-nums shrink-0">${b.score}/5</span>
+          </div>
+        `).join('');
+
+        const card = document.getElementById('copy-recommendation-card');
+        card.className = `lg:col-span-7 bg-white rounded-3xl border-2 ${snap.rec.borderClass} p-6 sm:p-9 flex flex-col justify-between transition-all`;
+
+        const pill = document.getElementById('rec-badge-pill');
+        pill.textContent = snap.rec.offerName;
+        pill.className = `inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${snap.rec.pillClass}`;
+
+        document.getElementById('rec-price-tag').innerHTML = snap.rec.priceHtml;
+        document.getElementById('live-rec-title').textContent = snap.rec.headline;
+        document.getElementById('rec-body-text').textContent = snap.rec.body;
+
+        document.getElementById('rec-deliverables-list').innerHTML = snap.rec.deliverables.map((item) => `
+          <li class="flex items-start gap-2 bg-e3-alabaster rounded-xl px-3 py-2 border warm-hairline">
+            <span class="text-e3-green font-extrabold mt-0.5">&#10003;</span>
+            <span class="font-medium text-e3-ink">${item}</span>
+          </li>
+        `).join('');
+
+        const mainWaUrl = buildWhatsAppUrl(buildStructuredMessage());
+        document.getElementById('live-wa-btn').setAttribute('href', mainWaUrl);
+        document.getElementById('final-wa-cta').setAttribute('href', mainWaUrl);
+
+        document.querySelectorAll('[data-wa-offer]').forEach((el) => {
+          const offer = el.getAttribute('data-wa-offer');
+          el.setAttribute('href', buildWhatsAppUrl(buildStructuredMessage(offer)));
+        });
+      }
+
+      document.getElementById('btn-reset-diagnostico').addEventListener('click', () => {
+        diagState.scores = DIMENSIONS.map((d) => d.defaultScore);
+        renderDimensions();
+        updateDiagnosticUI();
+      });
+
+      document.getElementById('live-wa-btn').addEventListener('click', sendToWebhookIfConfigured);
+      document.getElementById('final-wa-cta').addEventListener('click', sendToWebhookIfConfigured);
+
+      // 4. Seletor de Dia / Turno na Seção 8
+      document.querySelectorAll('.slot-day-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          slotState.day = btn.getAttribute('data-day');
+          document.querySelectorAll('.slot-day-btn').forEach((b) => {
+            const active = b.getAttribute('data-day') === slotState.day;
+            b.className = active
+              ? 'slot-day-btn px-3 py-2.5 rounded-full text-xs font-bold bg-e3-blue text-white transition-all'
+              : 'slot-day-btn px-3 py-2.5 rounded-full text-xs font-semibold bg-white/10 text-neutral-200 hover:bg-white/20 transition-all';
+          });
+          updateDiagnosticUI();
+        });
+      });
+
+      document.querySelectorAll('.slot-shift-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          slotState.shift = btn.getAttribute('data-shift');
+          document.querySelectorAll('.slot-shift-btn').forEach((b) => {
+            const active = b.getAttribute('data-shift') === slotState.shift;
+            b.className = active
+              ? 'slot-shift-btn px-3 py-2.5 rounded-full text-xs font-bold bg-e3-blue text-white transition-all'
+              : 'slot-shift-btn px-3 py-2.5 rounded-full text-xs font-semibold bg-white/10 text-neutral-200 hover:bg-white/20 transition-all';
+          });
+          updateDiagnosticUI();
+        });
+      });
+
+      // 5. Carrossel Dores vs Ganhos (botões, abas e swipe)
+      const SLIDES = [
+        {
+          title: '1. Comercial e vendas',
+          pain: 'Orçamentos enviados somem sem cobrança. Clientes que já compraram ficam meses sem contato e o fechamento depende da sorte no fim do mês.',
+          gain: 'Funil com etapas claras, rotina diária de retorno de propostas e plano prático para reativar clientes inativos.'
+        },
+        {
+          title: '2. Operação e retrabalho',
+          pain: 'Sua equipe passa o dia apagando incêndio, refazendo pedidos e tirando dúvidas básicas porque os processos moram na cabeça do dono.',
+          gain: 'Fluxos escritos com responsável definido por etapa, menos erro na entrega e mais capacidade produtiva com a mesma folha.'
+        },
+        {
+          title: '3. Custos e margem',
+          pain: 'A empresa fatura bem, porém o dinheiro some antes de virar lucro porque ninguém enxerga o custo real do retrabalho e das falhas de execução.',
+          gain: 'Mapeamento direto dos ralos de desperdício e plano de corte focado em margem, medido sobre a sua linha de base.'
+        },
+        {
+          title: '4. Gestão e tecnologia',
+          pain: 'Planilhas espalhadas e assinaturas de ferramentas caras compradas sem processo pronto, gerando mais mensalidade e pouca clareza para decidir.',
+          gain: 'Painel enxuto com os números que importam e automação ou IA apenas depois que o fluxo funciona e prova retorno.'
+        }
+      ];
+
+      let currentSlide = 0;
+      const carouselTabs = document.querySelectorAll('.carousel-tab');
+
+      function renderSlide(idx) {
+        currentSlide = (idx + SLIDES.length) % SLIDES.length;
+        const s = SLIDES[currentSlide];
+
+        carouselTabs.forEach((tab, i) => {
+          tab.className = i === currentSlide
+            ? 'carousel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-e3-ink text-white shadow-apple-sm transition-all'
+            : 'carousel-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-e3-ink border warm-hairline hover:border-e3-blue transition-all';
+        });
+
+        document.getElementById('carousel-counter').textContent = `${currentSlide + 1} / ${SLIDES.length}`;
+        document.getElementById('pain-slide-title').textContent = s.title;
+        document.getElementById('pain-slide-desc').textContent = s.pain;
+        document.getElementById('benefit-slide-title').textContent = s.title;
+        document.getElementById('benefit-slide-desc').textContent = s.gain;
+      }
+
+      carouselTabs.forEach((tab) => {
+        tab.addEventListener('click', () => renderSlide(Number(tab.getAttribute('data-slide'))));
+      });
+      document.getElementById('carousel-prev-btn').addEventListener('click', () => renderSlide(currentSlide - 1));
+      document.getElementById('carousel-next-btn').addEventListener('click', () => renderSlide(currentSlide + 1));
+
+      let touchStartX = 0;
+      const swipeZone = document.getElementById('carousel-swipe-zone');
+      swipeZone.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+      swipeZone.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(dx) > 45) renderSlide(dx < 0 ? currentSlide + 1 : currentSlide - 1);
+      }, { passive: true });
+
+      // 6. Menu mobile
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-menu-open');
+      const iconClose = document.getElementById('icon-menu-close');
+
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle('hidden', !open);
+        iconOpen.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+        mobileBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      mobileBtn.addEventListener('click', () => setMobileMenu(mobileMenu.classList.contains('hidden')));
+      document.querySelectorAll('.mobile-link').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+      // Inicialização
+      window.addEventListener('load', () => {
+        applyConfigToDOM();
+        renderDimensions();
+        updateDiagnosticUI();
+        renderSlide(0);
+      });
+    })();
+  </script>
+</body>
+</html>
