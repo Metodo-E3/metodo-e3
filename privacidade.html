@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade e LGPD | Método E3</title>
+  <meta name="description" content="Como o Método E3 trata os dados informados no Diagnóstico Preliminar e nos contatos via WhatsApp, nos termos da Lei nº 13.709/2018 (LGPD)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAA/1BMVEUGFBsuul0ZOVMECxcAAAANJisKGyUcQF0xxWEkS3ETRi8dQmEGExwSLEAYVTUqo1Umg1IollMGExwvvWAAAD8GExsQMywofFsEFBwHFR0bZjwuwF4fdEErhGAAAFUnUHkiWVwlbVoqfmEtn2AtoGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABdHGFnAAAAQHRSTlP+////AP////////+3//////9J/wTB//89hv////8D////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAps3npAAAAmNJREFUeNqtl4l2qyAQhhECcjWLMdEmsWl6l/d/xsuiDMiQBO3f0/S0Pf83A8ywkM2k9tqRN9VdW2cjk31LsrRtQ0Cm3SAc4Cs7vEviSwPOmwtZqIsyK8C5Wwrozhqw2ZLF2uohXMgKXRQgKwEWpUDaHD/3Zf7SkmtO/OpUgLhO50qyloBVsigG6z8ZQO4KGoIPyBarHKBfBCDsNuXQr8ygWDQENQdyDWCKLxcC3Bp8LlsFF3+vSfkAz69zCQFcJDXPX1bM/uYvo6BlQjWf9YGOr5uSVSFgplIRzU/wD5A/b1T6wQwI44nl+b3xi4M8iHAGTQZlbVSOH3oAWP6MHGQhDzzKgFK+0zKfZsfYef5T4C80IQIk1xXxq1oMeskC0vU3qF1kCP3IEOYAMQ6IHv8elf5VaT8KENRMJC3/fBj1T/wYQEzr+rv5UF/NUz8CcP7vRkVv7r1d/4Q/BoD/fm+a+yt/BJj8JeW9Koiegx/fSCaA2NkCcn7BmPIyGL/S/gmA1rYHp46CWnDxx35EAYyXYUd6Zyr4UYIFiFlHw17CfT9GsADoaF0/4Cf8CH6JEvgvX2Yn48L7dw+H+idK4A+wP5BlYp5Qgp8BfbU5j4SKJQCCvEWQNwRQq+/dGwdEI1EAzTpglgOUX0azmAEYN3jZRHXwoMnDEtYQ/CwuJOxkMeXIbkcQ6jeAGjsfub0VeUL9GlCnTja4Vbl2CPydLeXanafQUIh/GGb+zl51ORbf7HFsP49fBPGv42U7fbXgkYLBty+v++zFi+MHHhyrnzyrH12rn32rH57rn74/8vhe/vz/DwSaJ31m3u1GAAAAAElFTkSuQmCC" />
+  <style>
+    :root {
+      --bg-canvas: #FAF9F6;
+      --bg-stone: #F4F3EF;
+      --bg-card: #FFFFFF;
+      --bg-dark: #1D1D1F;
+      --border-subtle: #E5E4DF;
+      --text-primary: #1D1D1F;
+      --text-muted: #6E6E73;
+      --brand-blue: #0066CC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 0 16px; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #FFFFFF;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      object-fit: cover;
+    }
+    .brand-title { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+    .brand-dot { color: #2FBC5E; }
+    .brand-sub { display: block; font-size: 11px; color: #D2D2D7; letter-spacing: 0.04em; text-transform: uppercase; }
+    main { padding: 36px 0 56px; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 12px 30px -18px rgba(29, 29, 31, 0.18);
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.2; letter-spacing: -0.02em; }
+    h2 { margin: 28px 0 10px; font-size: 18px; color: #1D1D1F; }
+    p, li { color: #3A3A3C; font-size: 15px; }
+    .meta { color: var(--text-muted); font-size: 13px; margin: 0 0 20px; }
+    .notice {
+      background: var(--bg-stone);
+      border-left: 3px solid #1D1D1F;
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin: 18px 0;
+    }
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 20px;
+      margin-top: 24px;
+      border-radius: 9999px;
+      background: #0066CC;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .btn-back:focus-visible { outline: 3px solid #93C5FD; outline-offset: 2px; }
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-stone);
+      padding: 20px 0;
+      font-size: 13px;
+      color: #6E6E73;
+      text-align: center;
+    }
+    a { color: #0066CC; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Voltar ao Método E3">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAA/1BMVEUGFBsuu10ZOlQAAAAECxgkS3EOJS4xxmIcQFwKGyYQNSole08dQWAohVYTLUIGFB0wvWAGExwGFBwolVAURi8IFRoFEhomUHgYUzUshmEAAH8uwF4cZTsHDx4AAD8AAFUIECAfckArpVYhVFshYVoobGEpc2E20WoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeVVwHAAAAQHRSTlP+//8A///////////////P/3mm//8YNf///wL//yIEAx//////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAxxCw9wAAA4FJREFUeNq9mol2oyAUhgm1CC6JGpdMMp1us7z/G44LIjuYQP6eGptz+n9c4MomeBHU9XVzAnfr1NR9JzoC/o++fsCcQereAOgaEEhNpwPUIKBqBfDRgKBqPkRAdwKBdeoEQHD/kcAA1/e3CP4j4e39OgN+vTQgiprRegRcw/YfsS9dpwg6EE3dXEVNPEAzAXoQUf0ICNACiSrWCiBEiiFVLN1AiBrK04OkKqMx9CBIHy1nwu3GAOkKqEGQPpSUqSGCBgR6SkgEFkGwh5AUAwOEk0iIABAJMSLIvqJGkGSHqFUk+QcHyP6hAbx/KiZaaP/0cE6DAzj/qmqX3hqyiiT/JR8CAnj/tE1oxoUDyOWnOa1pA4I8RUz9Z/WfCP80AFhgXExarvMdlu9wAYmpfy7+y6VsNQCIoVl4/XCVHy0fBGgA4//j+RdjzhVPP5PG28Lln+TGDCCQEeDstlwx5uLy8E/Tg4FA+JqAeKsUzFWT239KZj2BUJO1TedawQX9XELx8TcSCHRK8a8oQPA3ESjguCO/qorPryTnnqjkQYCu/3PTu/TyYASc/83Xfw/A3L4WfyeAb+3yXK7KfP1dgDHJ8Kq/Zb7K398BGP2Zfpf5XPh8T/kdgM0fw++1/Fr/1jjQ2AC8P85Li//FPJBZANR/eShZ/VvLQGkG8PUP//xYpfjfbOW3AHj/AmZULVLKf2itA70JIPgfgbhQFerny56ePACpYyX1l1JaWF6mZ+BZRWTLKX6YdvjPBD+A0KpbKC5/RwwbAOE7/e0EBtAPbYWPv5XAANrpEfbztxEIPMLjESK+glhTK+Wn2xMV5+wioFdVUN482ZSNX2YZmpNuukW5i4AGFUCSHVtELoIKGNCuOb6LoAAGuHepwBN82oCA+wmamRd6NACecHMDhte7FlSfqTMC7UrJG/DTCShoB7hrkbhNf3WAgQIeWHHaG5l20wf8P5l/aUm0EOW3Jtrdu8n2NNsAxKF1gi0JufxZL9KP99IycO2O3BPb5U8BBfPVDjuqv2bAMQEGqfyh/E8cIIL/iW2Oj4AY5W/Y9j4aCqjsHWwjs8b/xlnPO/u6+q/ZAQUqvJbhycVY/oMuf/vtiMWr/2uPU4wzg/mIZe8h0TitTrTSPoDrZxxzRT+oi37UGP+wNPZxb/wD6+hH7k95aSD6aw/xX9x4wqsn8V+eifP6z3+0x0S0yg8jcwAAAABJRU5ErkJggg==" alt="Logomarca Método E3" width="40" height="40" />
+        <span>
+          <span class="brand-title">E3<span class="brand-dot">.</span></span>
+          <span class="brand-sub">Método E3 • Eficiência, Evolução e Escala</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <article class="card">
+        <h1>Política de Privacidade e Tratamento de Dados</h1>
+        <p class="meta">Última atualização: 22 de dezembro de 2026 • Em conformidade com a Lei nº 13.709/2018 (LGPD)</p>
+
+        <p>Esta página explica de forma direta como o <strong>Método E3: Eficiência, Evolução e Escala</strong> coleta, utiliza, armazena e descarta os dados enviados por meio do Diagnóstico Preliminar neste site.</p>
+
+        <h2>1. Quais dados coletamos nesta página</h2>
+        <ul>
+          <li><strong>Dados preenchidos voluntariamente:</strong> nome ou empresa e número de WhatsApp (quando informados).</li>
+          <li><strong>Respostas do diagnóstico preliminar:</strong> notas de 1 a 5 das 6 dimensões avaliadas, índice percentual calculado, faixa de maturidade, 2 principais gargalos e preferência de dia/turno para conversa.</li>
+          <li><strong>Dados técnicos mínimos:</strong> data/hora do envio e identificador interno do registro.</li>
+        </ul>
+        <p>Esta página pública não exige criação de conta, não solicita senhas nem dados bancários e não utiliza cookies de rastreamento publicitário.</p>
+
+        <h2>2. Finalidade e base legal</h2>
+        <p>Os dados são utilizados exclusivamente para gerar o resultado preliminar na tela, registrar o pedido de conversa solicitado pelo próprio titular e apoiar o atendimento comercial consultivo pelo WhatsApp. As bases legais aplicáveis são o <strong>consentimento</strong> e os <strong>procedimentos preliminares relacionados a contrato</strong> solicitados pelo titular (art. 7º, incisos I e V, da LGPD).</p>
+
+        <h2>3. Armazenamento e fornecedores</h2>
+        <p>A página é hospedada na infraestrutura <strong>Cloudflare</strong> e os registros do diagnóstico são enviados via conexão criptografada (HTTPS) para uma planilha administrativa no <strong>Google Planilhas / Google Workspace</strong>, com acesso restrito à equipe responsável. Esses fornecedores podem operar servidores fora do Brasil, sujeitos às respectivas cláusulas e padrões de segurança.</p>
+
+        <h2>4. Compartilhamento e retenção</h2>
+        <p>Não vendemos nem cedemos seus dados a terceiros para fins publicitários. Registros de diagnóstico preliminar sem evolução comercial são mantidos pelo período necessário para atendimento e revisão periódica (meta operacional de revisão e exclusão em até 12 meses após o último contato, salvo obrigação legal ou solicitação anterior de remoção).</p>
+
+        <h2>5. Seus direitos (art. 18 da LGPD) e canal de solicitação</h2>
+        <p>Você pode solicitar a qualquer momento a confirmação de tratamento, o acesso, a correção ou a exclusão dos dados enviados por meio dos nossos canais oficiais:</p>
+        <div class="notice">
+          <strong>Controlador responsável:</strong> Taticca Eventos — CNPJ: 08.312.692/0001-15<br />
+          <strong>E-mail (LGPD e Privacidade):</strong> <a href="mailto:e3metodo@gmail.com?subject=Solicitacao%20LGPD%20-%20Metodo%20E3">e3metodo@gmail.com</a><br />
+          <strong>WhatsApp Oficial:</strong> <a href="https://wa.me/5571988809050" target="_blank" rel="noopener noreferrer">+55 71 98880-9050</a><br />
+          <strong>Endereço Comercial:</strong> Avenida Tancredo Neves, nº 2539 - Edf. CEO Salvador Shopping - Torre Nova Iorque - Sala 2510, Salvador/BA - CEP: 41820-021.
+        </div>
+
+        <p><em>Nota de transparência:</em> este documento cobre o site público de captação e o diagnóstico preliminar. Projetos contratados com tratamento de dados internos ou carteiras de clientes finais seguem cláusula contratual específica de confidencialidade e LGPD.</p>
+
+        <a class="btn-back" href="index.html">← Voltar para o Método E3</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Método E3: Eficiência, Evolução e Escala • Taticca Eventos • CNPJ 08.312.692/0001-15 • <a href="index.html">Página inicial</a>
+    </div>
+  </footer>
+</body>
+</html>
